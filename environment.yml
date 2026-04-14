@@ -1,0 +1,14 @@
+name: nlp-assign2
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - pip
