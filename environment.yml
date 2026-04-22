@@ -5,10 +5,10 @@ channels:
 dependencies:
   - python=3.11
   - pytorch
-  - torchvision
+  - pandas
   - numpy
   - matplotlib
-  - scikit-learn
   - jupyterlab
   - ipykernel
+  - tqdm
   - pip
