@@ -6,8 +6,9 @@ dependencies:
   - python=3.11
   - pytorch
   - pandas
-  - numpy
+  - "numpy<2"
   - matplotlib
+  - scikit-learn
   - jupyterlab
   - ipykernel
   - tqdm
